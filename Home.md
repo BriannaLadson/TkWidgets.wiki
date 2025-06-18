@@ -1,3 +1,5 @@
-TkWidgets is a library of (mostly) canvas-based widgets for Tkinter. 
+TkWidgets is a library of (mostly) canvas-based widgets for Tkinter.
+
+* TkDateDropdown
 
 
