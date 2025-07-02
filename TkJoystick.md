@@ -35,3 +35,7 @@ A workaround would be to have a singular joystick for movement and have the play
 * **size**: Sets the size of the joystick.
 * **stick_color**: Sets the color of the stick. Default color is black.
 * **stick_width**: Sets the width of the stick.
+
+***
+## Additional Resources
+* [TkJoystick Video Tutorial](https://youtu.be/TC31YYJ8kc0?si=5Iy76hwWYlgxh3JY)
