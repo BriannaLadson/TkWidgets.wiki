@@ -2,6 +2,8 @@
 
 A widget that functions similar to joysticks found on video game controllers. Specifically designed for Tkinter game development on Android (Pydroid).
 
+![TkJoystick Gif](https://github.com/user-attachments/assets/32853995-afd6-4cb2-b44c-0f5c7f0e2a88)
+
 ***
 ## Creating a TkJoystick
 To create a TkJoystick, you pass in a parent widget and any additional options.
@@ -9,6 +11,11 @@ To create a TkJoystick, you pass in a parent widget and any additional options.
 ```
 w = TkJoystick(parent, option)
 ```
+***
+## Note for Android (Pydroid)
+When testing the TkJoystick on Pydroid, I found that you couldn't use multiple joysticks at the same time. For example, if you were creating a twin stick shooter where one joystick was for shooting and the other was for movement, only one of the joysticks would work. Also, because the phone registered two fingers on the screen, it would sometimes zoom the screen in/out.
+
+A workaround would be to have a singular joystick for movement and have the player auto shoot, similar to games like Vampire Survivors. 
 ***
 ## TkJoystick Options
 * **base_color**: Sets the color of the base.
