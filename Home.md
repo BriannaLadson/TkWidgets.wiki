@@ -8,4 +8,4 @@ TkWidgets is a library of (mostly) canvas-based widgets for Tkinter.
 
 ***
 ## Other Tutorials
-* [How to Create a Health Bar in Python Tkinter]()
+* [How to Create a Health Bar in Python Tkinter](https://github.com/BriannaLadson/TkWidgets/wiki/How-to-Create-a-Health-Bar-in-Python-Tkinter)
